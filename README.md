@@ -39,6 +39,12 @@ Contributions merged into [Slack Bolt for JavaScript](https://github.com/slackap
 - [Kaltura User Deprovisioning](https://github.com/Mrandrew9/Kaltura-User-Cleanup): Python-assisted access reconciliation and offboarding with human review.
 - [Miro ↔ Jira Server Integration](https://github.com/Mrandrew9/Miro-Jira-Server-On-Prem-Integration-via-OAuth-2.0): enterprise integration and OAuth configuration guidance.
 
+## Andrew goes AI 🤖
+
+I use **ChatGPT, Claude, Gemini, and Slackbot AI** as part of my engineering workflow. I explore how different AI tools can help with technical research, code and documentation, workflow automation, and enterprise collaboration.
+
+My focus is practical AI enablement: useful agents, clear permission boundaries, reliable evaluations, and human approval for consequential actions. AI should make engineering work better without trading away security or accountability.
+
 ## Areas of focus
 
 | Platform engineering | Security & identity | AI & automation |
