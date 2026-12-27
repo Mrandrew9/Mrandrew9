@@ -4,7 +4,7 @@
 
 ### Enterprise Platforms · Identity Automation · AI Enablement
 
-Building secure, scalable systems that connect people, applications, and AI.
+Building reliable enterprise SaaS platforms, identity automation, and AI-assisted IT operations.
 
 [Connect on LinkedIn](https://linkedin.com/in/Andrew-Yonan) · [Explore my repositories](https://github.com/Mrandrew9?tab=repositories)
 
@@ -25,9 +25,12 @@ Contributions merged into [Slack Bolt for JavaScript](https://github.com/slackap
 
 ## Featured engineering projects
 
+Two published Chrome extensions, alongside tested identity and automation projects. Each started with a practical IT or productivity problem.
+
 | Project | Status and what it demonstrates |
 | :--- | :--- |
-| **[DomainDock](https://github.com/Mrandrew9/domain-dock)** | **Published Chrome extension.** Local-first browser tab organization, search, and duplicate review. [Chrome Web Store](https://chromewebstore.google.com/detail/domaindock-%E2%80%94-tab-groups-f/oadgfklpbbeehmbmemgooajanolpmidi) |
+| **StatusDock** | **Published Chrome extension.** SaaS incident monitoring from the browser toolbar, with incident history, desktop alerts, copyable IT updates, and rate-limit-aware polling. |
+| **[DomainDock](https://github.com/Mrandrew9/domain-dock)** | **Published Chrome extension.** Local-first tab organization, duplicate review, and incident-focused browser sessions with reversible actions. [Chrome Web Store](https://chromewebstore.google.com/detail/domaindock-%E2%80%94-tab-groups-f/oadgfklpbbeehmbmemgooajanolpmidi) |
 | **[Okta Diagnostics Companion](https://github.com/Mrandrew9/okta-diagnostics-companion)** | **Community prototype.** Read-only sign-in and provisioning triage, System Log evidence, and safe CSV export. Unit-tested; live tenant validation pending. |
 | **[Enterprise SaaS Incident Intelligence](https://github.com/Mrandrew9/Ai-automation-lab/tree/main/projects/saas-incident-intelligence)** | **Tested detection workflow and architecture design.** Vendor status monitoring, incident deduplication, and owner routing; Jira/ServiceNow escalation is designed, not yet built. |
 | **[n8n Enterprise Automation Workflows](https://github.com/Mrandrew9/n8n-shop)** | **Reference implementations.** Identity approval and privacy workflows with human review gates, audit trails, and automated validation. |
