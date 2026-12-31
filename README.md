@@ -29,7 +29,7 @@ Two published Chrome extensions, alongside tested identity and automation projec
 
 | Project | Status and what it demonstrates |
 | :--- | :--- |
-| **StatusDock** | **Published Chrome extension.** SaaS incident monitoring from the browser toolbar, with incident history, desktop alerts, copyable IT updates, and rate-limit-aware polling. [Chrome Web Store](https://chromewebstore.google.com/detail/statusdock/jllgologilgockfpokhogbjehacfmmbh?hl=en) |
+| **[StatusDock](https://github.com/Mrandrew9/StatusDock)** | **Published Chrome extension.** SaaS incident monitoring from the browser toolbar, with incident history, desktop alerts, copyable IT updates, and rate-limit-aware polling. [Chrome Web Store](https://chromewebstore.google.com/detail/statusdock/jllgologilgockfpokhogbjehacfmmbh?hl=en) |
 | **[DomainDock](https://github.com/Mrandrew9/domain-dock)** | **Published Chrome extension.** Local-first tab organization, duplicate review, and incident-focused browser sessions with reversible actions. [Chrome Web Store](https://chromewebstore.google.com/detail/domaindock-%E2%80%94-tab-groups-f/oadgfklpbbeehmbmemgooajanolpmidi) |
 | **[Okta Diagnostics Companion](https://github.com/Mrandrew9/okta-diagnostics-companion)** | **Community prototype.** Read-only sign-in and provisioning triage, System Log evidence, and safe CSV export. Unit-tested; live tenant validation pending. |
 | **[Enterprise SaaS Incident Intelligence](https://github.com/Mrandrew9/Ai-automation-lab/tree/main/projects/saas-incident-intelligence)** | **Tested detection workflow and architecture design.** Vendor status monitoring, incident deduplication, and owner routing; Jira/ServiceNow escalation is designed, not yet built. |
